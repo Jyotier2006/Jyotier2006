@@ -14,4 +14,4 @@ I’m a Computer Science and Engineering student at Ahmedabad University, gradua
 
 I’m the Secretary of Ahmedabad University’s Programming Club. I compete on Codeforces, and my teammate and I placed first in the university’s Hack and Swap coding competition.
 
-[Find me on LinkedIn](https://www.linkedin.com/in/jyotier-vithlani-187973334/)
+[Find me on LinkedIn](https://www.linkedin.com/in/jyotier-vithalani-187973334/)
